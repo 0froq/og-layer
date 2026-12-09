@@ -156,6 +156,11 @@ export function contentOgOverride(
   }, path => hasShareFile(files, path))
 }
 
+/**
+ * Card component name for a page. `Paper` is the convention: the site supplies
+ * `components/OgImage/Paper.takumi.vue` (or `.satori.vue`) and receives the props that
+ * `paperFields()` returns. This layer ships no card template of its own.
+ */
 export function ogComponentName(page: { ogImage?: boolean | OgImageFrontmatter | null } | null | undefined): 'Paper' {
   const og = page?.ogImage
   const name = og && og !== true ? og.component?.trim() : undefined

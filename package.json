@@ -1,8 +1,8 @@
 {
   "name": "@froq/og-covers-layer",
   "type": "module",
-  "version": "0.1.0",
-  "description": "Self-contained Nuxt layer: nuxt-og-image v7 paper share cards (Takumi), fonts, and cover resolution.",
+  "version": "0.3.0",
+  "description": "Headless Nuxt layer for nuxt-og-image v7 (Takumi): module config, card fonts with Han slices, cover precedence, and the card props contract. Bring your own card template.",
   "exports": {
     ".": "./nuxt.config.ts",
     "./card-words": "./shared/card-words.ts"
