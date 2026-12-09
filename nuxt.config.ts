@@ -60,12 +60,14 @@ export default defineNuxtConfig({
         preload: false,
       },
       {
-        // Watermark only. True italic, not a slanted roman. OFL-1.1.
+        // Card title (roman) and watermark (true italic, not a slanted roman). OFL-1.1.
         // Notice: `@fontsource/eb-garamond/LICENSE` and `public/fonts/EB-Garamond-OFL.txt`.
+        // The static family is named `EB Garamond`; a site's variable copy registers as
+        // `EB Garamond Variable`, so the two do not collide.
         name: 'EB Garamond',
         provider: 'fontsource',
         weights: [400],
-        styles: ['italic'],
+        styles: ['normal', 'italic'],
         subsets: ['latin', 'latin-ext'],
         global: true,
         preload: false,
