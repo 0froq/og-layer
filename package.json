@@ -1,7 +1,7 @@
 {
   "name": "@froq/og-covers-layer",
   "type": "module",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Headless Nuxt layer for nuxt-og-image v7 (Takumi): module config, card fonts with Han slices, cover precedence, and the card props contract. Bring your own card template.",
   "exports": {
     ".": "./nuxt.config.ts",
@@ -9,8 +9,6 @@
   },
   "dependencies": {
     "@fontsource/eb-garamond": "5.3.0",
-    "@fontsource/geist-mono": "5.2.7",
-    "@fontsource/instrument-serif": "^5.3.0",
     "@fontsource/noto-serif-sc": "5.3.1",
     "@nuxt/fonts": "^1",
     "@takumi-rs/core": "^2.15.0",

@@ -51,15 +51,6 @@ export default defineNuxtConfig({
     families: [
       ...siteFaces.map(name => ({ name, provider: 'none' as const })),
       {
-        name: 'Instrument Serif',
-        provider: 'fontsource',
-        weights: [400],
-        styles: ['normal', 'italic'],
-        subsets: ['latin', 'latin-ext'],
-        global: true,
-        preload: false,
-      },
-      {
         // Card title (roman) and watermark (true italic, not a slanted roman). OFL-1.1.
         // Notice: `@fontsource/eb-garamond/LICENSE` and `public/fonts/EB-Garamond-OFL.txt`.
         // The static family is named `EB Garamond`; a site's variable copy registers as
@@ -68,15 +59,6 @@ export default defineNuxtConfig({
         provider: 'fontsource',
         weights: [400],
         styles: ['normal', 'italic'],
-        subsets: ['latin', 'latin-ext'],
-        global: true,
-        preload: false,
-      },
-      {
-        name: 'Geist Mono',
-        provider: 'fontsource',
-        weights: [400],
-        styles: ['normal'],
         subsets: ['latin', 'latin-ext'],
         global: true,
         preload: false,

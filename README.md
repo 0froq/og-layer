@@ -103,8 +103,9 @@ Auto-imported helpers from this layer:
 
 ## Fonts
 
-The layer registers the recommended stack for a paper card: Instrument Serif (title), Noto
-Serif SC (Han), Geist Mono (meta), and EB Garamond 400 roman (title) and italic (watermark). Page CSS keeps the
+The layer registers the recommended stack for a paper card: EB Garamond 400 roman (title) and
+italic (watermark), plus Noto Serif SC (Han). It ships no mono face: a card that sets a meta line
+brings its own, so this layer never loads a face nothing draws. Page CSS keeps the
 `chinese-simplified` cut of Noto Serif SC: one file, with common Han and the usual punctuation
 (em dash, fullwidth marks, middle dot, brackets). Share cards also receive every `unicode-range`
 slice of the full weight-400 face, so a character that cut omits — U+6E9E 溞 in `透明溞不是老鼠` —
@@ -123,6 +124,11 @@ The card moved out of the layer:
 - `app/types/og-covers.d.ts` (`ogCovers` appConfig shape) → the site
 
 Nothing else changed, so carrying those three files into the site keeps the output identical.
+
+v0.3.2 drops two faces nothing drew any more: Instrument Serif (the old title face) and Geist
+Mono (the old meta face). A card that needs a mono line registers its own, e.g. a Latin cut of
+the site's mono in `public/fonts/` plus an `@font-face` at an absolute URL, which is what the
+froQ site does.
 
 ## License
 
